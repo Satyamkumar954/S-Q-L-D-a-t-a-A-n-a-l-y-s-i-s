@@ -1,0 +1,121 @@
+Order_ID,Date,Region,City,Product_Category,Product_Name,Units_Sold,Unit_Price,Total_Revenue,Discount_Pct,Customer_Age,Customer_Gender,Payment_Method,Customer_Type,Salesperson,Return_Status
+2018,2024-01-02,South,Bangalore,Clothing,Saree,35,3700,129500,10,28,Male,Credit Card,B2B,Sneha T.,No
+2114,2024-01-03,South,Bangalore,Clothing,T-Shirt,35,600,21000,20,20,Female,Cash,B2B,Ankit S.,No
+2092,2024-01-04,West,Pune,Electronics,Headphones,1,4900,4900,0,26,Female,Net Banking,B2C,Priya M.,No
+2113,2024-01-15,West,Pune,Electronics,Smart TV,12,45700,548400,10,30,Male,Net Banking,B2C,Rahul K.,No
+2059,2024-01-21,East,Patna,Grocery,Sugar (10kg),188,600,112800,0,53,Female,UPI,B2B,Sneha T.,No
+2060,2024-01-21,North,Lucknow,Electronics,Laptop,22,89200,1962400,20,36,Male,Net Banking,B2C,Priya M.,No
+2097,2024-01-22,South,Bangalore,Grocery,Pulses Mix,108,400,43200,0,54,Female,UPI,B2B,Sneha T.,No
+2120,2024-01-25,East,Bhubaneswar,Grocery,Pulses Mix,114,300,34200,0,24,Male,Net Banking,B2B,Rahul K.,No
+2019,2024-01-26,West,Mumbai,Clothing,Jeans,18,1700,30600,10,34,Male,Net Banking,B2C,Vikram J.,Yes
+2102,2024-01-29,East,Bhubaneswar,Clothing,Saree,35,1000,35000,15,36,Female,Net Banking,B2B,Rahul K.,No
+2055,2024-01-31,West,Ahmedabad,Grocery,Atta (10kg),200,400,80000,0,49,Female,Debit Card,B2B,Vikram J.,No
+2104,2024-02-01,North,Delhi,Grocery,Pulses Mix,98,400,39200,0,42,Female,Debit Card,B2B,Sneha T.,No
+2014,2024-02-04,North,Lucknow,Furniture,Office Chair,5,10800,54000,0,28,Male,UPI,B2C,Ankit S.,No
+2044,2024-02-08,North,Chandigarh,Clothing,Jacket,42,1500,63000,10,25,Female,Cash,B2B,Vikram J.,No
+2008,2024-02-16,East,Patna,Grocery,Pulses Mix,142,300,42600,0,36,Male,Debit Card,B2B,Ankit S.,No
+2024,2024-02-17,East,Kolkata,Furniture,Bed Frame,3,15300,45900,0,44,Female,Net Banking,B2C,Sneha T.,Yes
+2049,2024-02-17,West,Mumbai,Grocery,Pulses Mix,171,200,34200,0,63,Female,Cash,B2B,Rahul K.,Yes
+2017,2024-02-20,West,Mumbai,Clothing,Saree,22,1700,37400,15,23,Male,Cash,B2C,Ankit S.,No
+2077,2024-02-28,South,Chennai,Furniture,Bed Frame,3,22800,68400,0,44,Female,Net Banking,B2C,Sneha T.,No
+2096,2024-03-02,North,Lucknow,Electronics,Laptop,7,55400,387800,0,42,Female,Net Banking,B2C,Ankit S.,No
+2035,2024-03-03,North,Delhi,Grocery,Cooking Oil (5L),182,600,109200,0,51,Male,Debit Card,B2B,Sneha T.,No
+2012,2024-03-06,North,Chandigarh,Clothing,Shoes,10,1100,11000,20,31,Male,Debit Card,B2C,Sneha T.,No
+2040,2024-03-06,West,Ahmedabad,Electronics,Smart TV,22,37200,818400,20,43,Female,Credit Card,B2C,Vikram J.,No
+2118,2024-03-09,East,Bhubaneswar,Electronics,Tablet,24,21100,506400,20,38,Male,Debit Card,B2C,Ankit S.,No
+2108,2024-03-11,East,Kolkata,Electronics,Tablet,6,22900,137400,0,28,Female,Credit Card,B2C,Priya M.,No
+2007,2024-03-14,West,Ahmedabad,Furniture,Office Chair,5,10400,52000,5,41,Female,Cash,B2C,Rahul K.,No
+2072,2024-03-14,West,Pune,Clothing,Jeans,10,1300,13000,20,28,Male,Cash,B2C,Priya M.,No
+2089,2024-03-19,West,Mumbai,Grocery,Spice Pack,130,100,13000,0,49,Female,Net Banking,B2B,Sneha T.,No
+2109,2024-03-25,North,Delhi,Furniture,Bed Frame,5,13300,66500,10,37,Male,Credit Card,B2C,Sneha T.,No
+2067,2024-04-06,West,Pune,Clothing,Saree,35,4000,140000,15,26,Female,Cash,B2B,Priya M.,No
+2082,2024-04-07,East,Patna,Electronics,Smartwatch,18,14400,259200,20,29,Male,Cash,B2C,Ankit S.,No
+2110,2024-04-09,South,Hyderabad,Grocery,Pulses Mix,164,300,49200,0,36,Male,Net Banking,B2B,Rahul K.,No
+2038,2024-04-15,South,Hyderabad,Clothing,T-Shirt,31,800,24800,15,33,Female,Cash,B2B,Sneha T.,Yes
+2022,2024-04-19,East,Bhubaneswar,Grocery,Sugar (10kg),52,400,20800,0,51,Male,UPI,B2B,Vikram J.,No
+2006,2024-04-22,North,Delhi,Clothing,Shoes,20,3200,64000,10,30,Female,Net Banking,B2C,Rahul K.,No
+2075,2024-04-22,West,Ahmedabad,Furniture,Office Chair,5,6200,31000,10,46,Male,Debit Card,B2C,Priya M.,No
+2083,2024-04-29,North,Delhi,Electronics,Tablet,5,21200,106000,0,20,Male,Debit Card,B2C,Rahul K.,No
+2070,2024-04-30,East,Kolkata,Grocery,Sugar (10kg),174,600,104400,0,56,Male,Debit Card,B2B,Rahul K.,Yes
+2100,2024-04-30,South,Bangalore,Electronics,Headphones,17,2900,49300,20,24,Female,Net Banking,B2C,Ankit S.,No
+2111,2024-05-08,East,Bhubaneswar,Grocery,Pulses Mix,157,400,62800,0,32,Male,Debit Card,B2B,Ankit S.,No
+2053,2024-05-09,North,Delhi,Electronics,Headphones,16,5100,81600,15,32,Female,Credit Card,B2C,Sneha T.,Yes
+2023,2024-05-15,South,Hyderabad,Furniture,Sofa,4,23000,92000,5,28,Female,UPI,B2C,Ankit S.,No
+2027,2024-05-16,South,Chennai,Clothing,Jeans,6,2100,12600,0,39,Female,Cash,B2C,Priya M.,No
+2066,2024-05-16,South,Hyderabad,Grocery,Cooking Oil (5L),67,600,40200,0,39,Female,Net Banking,B2B,Ankit S.,No
+2050,2024-05-18,East,Kolkata,Furniture,Wardrobe,5,26100,130500,5,55,Female,Net Banking,B2C,Rahul K.,No
+2105,2024-05-24,South,Bangalore,Electronics,Laptop,15,76200,1143000,15,34,Male,Net Banking,B2C,Sneha T.,No
+2071,2024-05-30,North,Lucknow,Electronics,Smart TV,23,28500,655500,15,18,Male,Net Banking,B2C,Rahul K.,Yes
+2119,2024-05-30,South,Chennai,Grocery,Spice Pack,96,200,19200,0,30,Male,Cash,B2B,Priya M.,Yes
+2076,2024-05-31,South,Bangalore,Electronics,Smartwatch,10,6000,60000,15,19,Female,Credit Card,B2C,Rahul K.,Yes
+2062,2024-06-10,West,Ahmedabad,Grocery,Sugar (10kg),152,600,91200,0,57,Male,Cash,B2B,Rahul K.,Yes
+2098,2024-06-15,West,Pune,Grocery,Spice Pack,156,300,46800,0,40,Male,Cash,B2B,Priya M.,Yes
+2041,2024-06-16,North,Lucknow,Electronics,Smartwatch,5,15900,79500,10,23,Male,Net Banking,B2C,Priya M.,No
+2061,2024-06-19,East,Kolkata,Clothing,Shoes,45,2200,99000,15,18,Female,Net Banking,B2B,Rahul K.,No
+2106,2024-06-19,North,Chandigarh,Furniture,Office Chair,1,13400,13400,10,46,Female,Debit Card,B2C,Ankit S.,No
+2016,2024-06-22,East,Kolkata,Grocery,Atta (10kg),63,400,25200,0,65,Male,UPI,B2B,Ankit S.,No
+2069,2024-06-22,West,Mumbai,Electronics,Smartwatch,14,8600,120400,20,22,Male,Cash,B2C,Vikram J.,No
+2003,2024-06-25,East,Patna,Furniture,Study Table,3,6700,20100,0,33,Female,UPI,B2C,Vikram J.,No
+2005,2024-06-30,North,Chandigarh,Clothing,T-Shirt,22,800,17600,15,36,Female,Credit Card,B2C,Priya M.,No
+2026,2024-06-30,West,Mumbai,Clothing,T-Shirt,28,600,16800,10,27,Male,Credit Card,B2C,Vikram J.,Yes
+2090,2024-06-30,West,Ahmedabad,Electronics,Smartwatch,5,14500,72500,0,36,Female,UPI,B2C,Sneha T.,No
+2084,2024-07-02,South,Bangalore,Clothing,Shoes,16,1700,27200,10,37,Male,Credit Card,B2C,Priya M.,Yes
+2085,2024-07-04,East,Bhubaneswar,Electronics,Laptop,14,77900,1090600,20,21,Male,Cash,B2C,Vikram J.,No
+2080,2024-07-08,North,Lucknow,Electronics,Tablet,4,27600,110400,0,25,Male,Cash,B2C,Vikram J.,No
+2099,2024-07-21,North,Chandigarh,Grocery,Rice Bag (25kg),161,1300,209300,0,59,Female,Debit Card,B2B,Rahul K.,Yes
+2028,2024-07-23,West,Pune,Clothing,Jeans,27,2200,59400,15,23,Male,UPI,B2C,Rahul K.,No
+2034,2024-07-23,North,Delhi,Clothing,Saree,9,4500,40500,10,29,Male,Cash,B2C,Priya M.,No
+2086,2024-07-24,South,Chennai,Electronics,Smartwatch,10,18300,183000,15,38,Male,UPI,B2C,Sneha T.,No
+2015,2024-07-27,East,Patna,Grocery,Cooking Oil (5L),196,600,117600,0,58,Female,Credit Card,B2B,Priya M.,No
+2056,2024-07-28,South,Hyderabad,Furniture,Bookshelf,2,4000,8000,0,39,Male,Credit Card,B2C,Sneha T.,Yes
+2065,2024-07-31,North,Lucknow,Grocery,Rice Bag (25kg),89,1700,151300,0,53,Female,Debit Card,B2B,Sneha T.,No
+2054,2024-08-01,North,Chandigarh,Electronics,Laptop,19,47600,904400,15,20,Male,UPI,B2C,Vikram J.,No
+2116,2024-08-01,North,Chandigarh,Clothing,Kurta,23,900,20700,15,16,Female,Credit Card,B2C,Priya M.,No
+2088,2024-08-08,East,Bhubaneswar,Grocery,Pulses Mix,160,400,64000,0,28,Male,Debit Card,B2B,Sneha T.,No
+2029,2024-08-10,West,Ahmedabad,Furniture,Office Chair,3,7900,23700,0,44,Male,UPI,B2C,Rahul K.,No
+2112,2024-08-11,North,Delhi,Electronics,Tablet,25,17100,427500,10,26,Female,Debit Card,B2C,Ankit S.,No
+2013,2024-08-12,West,Mumbai,Clothing,Shoes,49,3300,161700,10,38,Female,Cash,B2B,Vikram J.,No
+2101,2024-08-17,South,Hyderabad,Electronics,Laptop,25,88700,2217500,20,33,Female,Debit Card,B2C,Vikram J.,No
+2036,2024-08-18,East,Bhubaneswar,Grocery,Pulses Mix,179,400,71600,0,49,Female,Credit Card,B2B,Rahul K.,No
+2093,2024-08-20,North,Delhi,Clothing,Kurta,10,500,5000,20,32,Male,Cash,B2C,Rahul K.,No
+2115,2024-08-22,West,Ahmedabad,Electronics,Tablet,10,21000,210000,10,19,Male,Cash,B2C,Ankit S.,No
+2043,2024-08-26,South,Chennai,Electronics,Headphones,8,3400,27200,0,33,Male,Debit Card,B2C,Rahul K.,No
+2046,2024-09-04,West,Pune,Furniture,Bookshelf,2,8800,17600,10,39,Female,Debit Card,B2C,Sneha T.,No
+2011,2024-09-07,South,Bangalore,Clothing,Jacket,15,3600,54000,20,40,Male,Debit Card,B2C,Ankit S.,No
+2068,2024-09-14,North,Lucknow,Furniture,Bookshelf,4,9000,36000,10,37,Female,UPI,B2C,Vikram J.,No
+2010,2024-09-16,East,Patna,Electronics,Tablet,6,26100,156600,10,18,Female,Debit Card,B2C,Ankit S.,No
+2103,2024-09-16,West,Ahmedabad,Electronics,Smartphone,10,21400,214000,10,38,Male,Debit Card,B2C,Sneha T.,No
+2095,2024-09-26,East,Bhubaneswar,Clothing,Shoes,27,1200,32400,15,19,Female,Debit Card,B2C,Rahul K.,No
+2030,2024-10-02,North,Lucknow,Grocery,Pulses Mix,115,200,23000,0,24,Female,UPI,B2B,Priya M.,No
+2037,2024-10-03,West,Pune,Clothing,Jacket,9,2600,23400,5,23,Female,Net Banking,B2C,Ankit S.,No
+2025,2024-10-06,South,Hyderabad,Furniture,Study Table,5,9600,48000,10,28,Male,UPI,B2C,Ankit S.,No
+2064,2024-10-09,South,Bangalore,Furniture,Wardrobe,4,34500,138000,0,29,Male,Credit Card,B2C,Ankit S.,No
+2031,2024-10-10,East,Patna,Furniture,Bookshelf,3,4500,13500,5,54,Female,Cash,B2C,Priya M.,No
+2052,2024-10-10,East,Patna,Clothing,Jacket,50,1200,60000,20,20,Female,UPI,B2B,Rahul K.,Yes
+2048,2024-10-11,South,Chennai,Grocery,Cooking Oil (5L),116,700,81200,0,43,Female,Debit Card,B2B,Ankit S.,No
+2091,2024-10-11,East,Patna,Furniture,Office Chair,2,17900,35800,0,58,Male,UPI,B2C,Rahul K.,No
+2020,2024-10-18,North,Chandigarh,Electronics,Laptop,20,43500,870000,10,39,Male,Cash,B2C,Priya M.,Yes
+2058,2024-10-18,South,Chennai,Clothing,Jacket,14,3800,53200,10,17,Male,Net Banking,B2C,Rahul K.,No
+2074,2024-10-21,West,Ahmedabad,Furniture,Study Table,4,8900,35600,0,43,Female,Debit Card,B2C,Rahul K.,No
+2078,2024-10-26,West,Ahmedabad,Furniture,Office Chair,1,15100,15100,5,35,Female,Net Banking,B2C,Sneha T.,No
+2073,2024-10-27,East,Patna,Electronics,Smart TV,22,34700,763400,20,23,Male,Cash,B2C,Rahul K.,No
+2002,2024-10-28,South,Chennai,Electronics,Headphones,23,4000,92000,20,40,Female,Credit Card,B2C,Rahul K.,No
+2001,2024-10-29,North,Delhi,Electronics,Smartwatch,8,12000,96000,0,22,Male,Debit Card,B2C,Sneha T.,Yes
+2051,2024-11-01,South,Chennai,Furniture,Office Chair,2,9700,19400,0,58,Female,Debit Card,B2C,Rahul K.,No
+2039,2024-11-04,West,Pune,Grocery,Rice Bag (25kg),126,1400,176400,0,46,Female,Debit Card,B2B,Priya M.,No
+2032,2024-11-06,South,Bangalore,Furniture,Wardrobe,1,26000,26000,5,46,Male,Cash,B2C,Rahul K.,No
+2057,2024-11-16,North,Chandigarh,Clothing,Jacket,23,3400,78200,20,30,Male,Credit Card,B2C,Vikram J.,No
+2063,2024-11-16,North,Delhi,Grocery,Atta (10kg),98,300,29400,0,55,Female,Debit Card,B2B,Sneha T.,No
+2087,2024-11-20,West,Pune,Electronics,Smartphone,20,20200,404000,10,20,Male,Net Banking,B2C,Vikram J.,No
+2117,2024-11-21,East,Patna,Electronics,Headphones,17,7900,134300,20,18,Female,Cash,B2C,Sneha T.,Yes
+2045,2024-11-27,East,Bhubaneswar,Electronics,Headphones,12,2000,24000,20,31,Female,UPI,B2C,Rahul K.,No
+2042,2024-11-28,East,Kolkata,Grocery,Sugar (10kg),170,400,68000,0,23,Male,Net Banking,B2B,Ankit S.,No
+2094,2024-12-04,East,Bhubaneswar,Electronics,Smartphone,6,15900,95400,0,39,Male,Net Banking,B2C,Sneha T.,No
+2021,2024-12-08,North,Delhi,Grocery,Spice Pack,194,300,58200,0,55,Female,Net Banking,B2B,Rahul K.,No
+2047,2024-12-08,East,Bhubaneswar,Clothing,T-Shirt,33,600,19800,10,40,Female,Debit Card,B2B,Sneha T.,No
+2107,2024-12-09,East,Patna,Grocery,Cooking Oil (5L),129,500,64500,0,57,Female,Net Banking,B2B,Vikram J.,No
+2033,2024-12-10,South,Chennai,Grocery,Spice Pack,71,100,7100,0,40,Female,UPI,B2B,Rahul K.,No
+2009,2024-12-14,West,Ahmedabad,Electronics,Smart TV,20,39500,790000,15,34,Female,Debit Card,B2C,Ankit S.,Yes
+2081,2024-12-19,South,Bangalore,Grocery,Spice Pack,175,100,17500,0,61,Female,Net Banking,B2B,Rahul K.,Yes
+2079,2024-12-24,South,Bangalore,Grocery,Rice Bag (25kg),193,1600,308800,0,42,Male,UPI,B2B,Rahul K.,No
+2004,2024-12-26,North,Delhi,Grocery,Rice Bag (25kg),125,1600,200000,0,62,Female,Debit Card,B2B,Ankit S.,No
